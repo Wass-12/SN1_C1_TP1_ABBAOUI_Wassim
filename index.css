@@ -1,0 +1,13 @@
+body 
+{
+background-color: #141994;
+margin: 0;
+}
+
+#nav 
+{
+padding: 1rem;
+border-bottom: solid #c2ed2a 1px;
+box-shadow: 0 1rem 1rem #c43030;
+}
+
