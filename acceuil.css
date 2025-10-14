@@ -1,0 +1,20 @@
+body
+{
+border: 5px solid rgba(59, 55, 55, 0.607);
+margin: 10px;
+box-sizing: border-box;
+padding: 8%;
+}
+
+.image_2 {
+position: relative;
+top: 0px;
+width: 300px;
+left: 700px;
+}
+
+.image_1 {
+position: relative;
+top: 0px;
+width: 300px;
+}
