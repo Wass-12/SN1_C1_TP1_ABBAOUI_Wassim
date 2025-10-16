@@ -5,13 +5,6 @@ width: 300px;
 left: 700px;
 }
 
-.liste {
-    position: absolute;
-    top: 100px;
-    left: 100px;
-}
-
-
 .album_1 .album_2 {
  display: flex;
  justify-content: between;
