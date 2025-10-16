@@ -1,3 +1,9 @@
 .Formulaire_contact {
     text-align: center;
 }
+
+@media screen and (max-width: 600px) {
+    .main-img {
+        width: 90%;
+    }
+}
